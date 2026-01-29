@@ -1,0 +1,17 @@
+{
+  "name": "npm-output-repro-project",
+  "version": "1.0.0",
+  "description": "Reproduction project for NPM output issue in Run tool window",
+  "main": "index.js",
+  "scripts": {
+    "test:jest": "jest",
+    "test:jest-no-color": "jest --no-color",
+    "simple-output": "node ./scripts/simple.js",
+    "large-output": "node ./scripts/large-output.js",
+    "color-output": "node ./scripts/colors.js",
+    "error-output": "node -e \"console.log('Normal log'); console.error('Error log'); process.exit(1);\""
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
